@@ -12,7 +12,12 @@ Table 1: Questions and Answers
 |1.Should the prototype be fully automated or semi -automated?|The prototype is semi-automated.|Objective|
 2.What is your budget?|Around 3k.|Constraint
 3.What should be the weight of the prototype?|Preferably a light one.|Constraint
-4.Should the prototype be portable?|Yes, the prototype should be portable.|Function
+4.Should the prototype be portable?|Yes, the prototype should be portable.|Function|
+
+
+
+
+
 5.Where would you like to implement the prototype?|MNC Companies.|Objective
 6.Should the prototype be rechargeable?|Yes, the prototype should be rechargeable.|Function
 7.What are the expected features?|It should sense the movement of the master robot.It should paint a specific logo.|Function|
@@ -43,6 +48,20 @@ Table 3: Identified Objectives
 |04.	|The prototype should be portable.|
 
  _**Problem definition version 1.1**:_-Design a semi-automated, user-friendly and portable prototype that is used to write/draw specific logos.
+
+
+
+1.4 Identify Constraints
+
+Step 1:Prepare a list of design constraints
+
+|S.NO |                     CONSTRAINTS                                 |
+|-----|-----------------------------------------------------------------|
+| 01  | The prototype should be less weighted.                          |
+| 02  | The prototype should paint at least one logo per minute.        |                                                                                                                         
+| 03  |The prototype should work for 30 minutes continuously.           |
+| 04  |The prototype should be durable for 2 to 3 use .                 |
+| 05  |Cost of prototype should be within Rs-3000.                      |
 
                                        
  
